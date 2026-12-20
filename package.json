@@ -1,0 +1,12 @@
+{
+  "name": "vietmed-3d",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node scripts/check.mjs",
+    "offline": "node scripts/offline.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.5"
+  }
+}
