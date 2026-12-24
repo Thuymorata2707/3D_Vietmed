@@ -2,7 +2,8 @@
 let template;
 function loadMachine() {
   const loader = new THREE.GLTFLoader();
-  if (!globalThis.VIETMED_LOCAL) return loader.loadAsync("./data/cl-8000i.glb");
+  if (!globalThis.VIETMED_LOCAL)
+    return loader.loadAsync(`${globalThis.VIETMED_ASSET_ROOT || "/dist"}/data/cl-8000i.glb`);
   const str = atob(globalThis.VIETMED_LOCAL.cl8000);
   const bytes = Uint8Array.from(str, (c) => c.charCodeAt(0));
   return loader.parseAsync(bytes.buffer, "");

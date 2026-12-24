@@ -1,0 +1,3 @@
+import React from "react";
+import CategoryPage from "../CategoryPage.jsx";
+export default function ImmunologyPage(props) { return <CategoryPage {...props} config={{ title: "Máy xét nghiệm miễn dịch", mark: "LAB", keys: ["lab"], matches: (item) => /miễn dịch|immuno|lumipulse|cl-/i.test(`${item.label} ${item.type} ${item.name} ${item.model}`), description: "Thiết bị xét nghiệm miễn dịch tự động và các giải pháp xét nghiệm chuyên biệt.", related: [{ title: "Fujirebio", path: "/collections/xet-nghiem-mien-dich-fujirebio" }, { title: "Máy xét nghiệm", path: "/collections/may-xet-nghiem" }] }} />; }

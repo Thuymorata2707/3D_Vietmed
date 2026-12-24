@@ -234,4 +234,15 @@ export class ProductView {
     };
     tick();
   }
+  dispose() {
+    this.version++;
+    this.spin(false);
+    cancelAnimationFrame(this.pending);
+    this.observer?.disconnect();
+    this.controls?.dispose();
+    disposeTree(this.scene);
+    this.render?.dispose?.();
+    this.el?.replaceChildren();
+    this.model = null;
+  }
 }

@@ -1,0 +1,3 @@
+import React from "react";
+import CategoryPage from "../CategoryPage.jsx";
+export default function LaboratoryPage(props) { return <CategoryPage {...props} config={{ title: "Máy xét nghiệm", mark: "LAB", keys: ["lab"], description: "Danh mục thiết bị xét nghiệm huyết học, sinh hóa, miễn dịch và nước tiểu phục vụ phòng xét nghiệm.", related: [{ title: "Sinh hóa", path: "/collections/sinh-hoa" }, { title: "Huyết học", path: "/collections/huyet-hoc" }, { title: "Miễn dịch", path: "/collections/mien-dich" }, { title: "Nước tiểu", path: "/collections/nuoc-tieu" }, { title: "Fujirebio", path: "/collections/xet-nghiem-mien-dich-fujirebio" }] }} />; }
